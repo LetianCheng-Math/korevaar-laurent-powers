@@ -1,0 +1,46 @@
+\section{From finite to infinite omissions}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Lemma~\ref{variation} gives the equivalence of (3) and (4), since
+reparametrization preserves variation. Proposition~\ref{finite} shows that
+(3) implies (2). We prove two more implications.
+
+\subsection*{Every finite obstruction precludes all infinite omissions}
+Suppose that (3) fails. Choose a nonzero polynomial $P$ of degree $d$
+with finite weighted integral. Let $F$ be \emph{any} set of $d+1$ distinct
+integers. For $b>\max F$ take the linear map
+\[
+ \C^{F}\longrightarrow \C[z]/(P),\qquad
+ (a_n)_{n\in F}\longmapsto
+             \sum_{n\in F}a_n z^{b-1-n}\pmod{P}.
+\]
+The target has dimension $d$, including dimension zero for a constant
+polynomial. Some nontrivial combination maps to zero. Distinct degrees
+ensure that the resulting polynomial is nonzero. It is a multiple of
+$P$ and so has finite weighted integral, since the multiplier is bounded
+on $\Gamma$. By Proposition~\ref{finite}, $F$ is nonremovable.
+Any superset is nonremovable as well. This proves (1) implies (3).
+
+\subsection*{Simultaneous approximation}
+Assume (2). Identify a subset $F$ with its indicator in the compact
+metrizable product $\{0,1\}^{\Z}$. Fix a countable dense sequence $(h_j)$
+in $C(\Gamma)$. For each pair $j,k\ge1$ let $\mathcal O_{j,k}$ be the
+sets $F$ for which some Laurent polynomial $L$ supported off $F$ satisfies
+\[
+                         \|h_j-L\|_\infty<1/k.
+\]
+This condition is open since each witness uses finitely many exponents.
+It is dense since all finite deletion sets belong to it and such sets
+are dense in the product. The removable sets are precisely
+$\bigcap_{j,k}\mathcal O_{j,k}$, a dense $G_\delta$ by Baire's theorem.
+
+For each $l\ge1$ the sets $F$ containing a run of $l$ consecutive integers
+above $l$ and another below $-l$ also form an open dense set. Indeed,
+these two runs can be placed beyond any finite list of constrained
+coordinates. Intersecting all these open dense sets with the preceding
+ones proves (1) and the last assertion.
+\end{proof}
+
+The two arguments explain the quantifiers. One finite obstruction stops
+every infinite deletion. In the absence of one, even prescribing finitely
+many decisions about which powers to keep is compatible with infinitely
+many further omissions.

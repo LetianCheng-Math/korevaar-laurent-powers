@@ -1,0 +1,55 @@
+\section{The finite obstruction}
+\begin{lemma}\label{variation}
+For a polynomial $P=Q'$ with $P\ne0$,
+\[
+ \int_\Gamma |P|\,d\HH<\infty
+ \quad\Longleftrightarrow\quad
+ \var_{\T}(Q\circ\phi)<\infty
+ \quad\Longleftrightarrow\quad
+                 (P\circ\phi)\phi'\in H^1 .
+\]
+The variation is computed on the circle, over one full traversal.
+\end{lemma}
+\begin{proof}
+Where $P$ does not vanish, $Q$ has a locally Lipschitz inverse branch.
+Thus finite variation forces every compact subarc avoiding the zeros
+to be rectifiable, by a finite subdivision. A finite weighted integral has
+the same consequence since $|P|$ is bounded below there and a simple
+arc of finite $\HH$ measure is rectifiable. On any such rectifiable subarc
+$J$ the arclength formula gives
+\[
+               \var_J Q=\int_J |P(z)|\,d\HH(z).
+\]
+This counts the traversal with multiplicity if $Q$ folds the arc.
+Cut the curve at the finitely many zeros and one additional point,
+and exhaust the resulting open arcs by compact subarcs. The endpoints
+have zero $\HH$ measure and continuity recovers their variations by limits
+of partitions. Hence finiteness on either side of the first equivalence
+gives equality.
+
+Write $f=Q\circ\phi$, continuous on the closed disk. On a circle of radius
+$r<1$ the variation of its boundary trace is
+\[
+                   2\pi r\int_\T |f'(r\xi)|\,d\m(\xi).
+\]
+If $f'\in H^1$, the variations are uniformly bounded, and the bound passes
+to the boundary by taking each finite partition to the limit. Conversely,
+the radial traces are Poisson averages of rotations of the boundary trace.
+For any partition the triangle inequality bounds its sum of increments
+by the boundary variation. Thus the displayed quantity is bounded and
+$f'\in H^1$, again using compactness near zero.
+\end{proof}
+
+\begin{proposition}\label{finite}
+For a finite $F\subset\Z$ and an integer $b$ above it, $F$ is nonremovable
+if and only if there is a nonzero polynomial
+\[
+              P(z)=\sum_{n\in F}a_n z^{b-1-n},
+              \qquad \int_\Gamma |P|\,d\HH<\infty .
+\]
+\end{proposition}
+\begin{proof}
+The allowed Taylor degrees in Proposition~\ref{prescribed} are now finite.
+Consequently $G$ is a polynomial by the identity theorem. Apply
+Lemma~\ref{variation} in both directions.
+\end{proof}

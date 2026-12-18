@@ -1,0 +1,101 @@
+\section{Moments on one side of zero}
+Write $\D$ for the disk, $\T$ for its boundary and $\m$ for normalized
+arclength on $\T$. Fix a conformal map $\phi:\D\to\Omega$ with $\phi(0)=0$.
+By Carath\'eodory's theorem it extends to a homeomorphism of the closures.
+For a finite complex Borel measure $\mu$ on $\Gamma$ put
+\[
+        m_n(\mu)=\int_\Gamma z^n\,d\mu(z),\qquad n\in\Z .
+\]
+By Hahn--Banach and the Riesz representation theorem, $F$ is nonremovable
+exactly when some nonzero $\mu$ has $m_n(\mu)=0$ for $n\notin F$.
+
+\begin{lemma}\label{analytic}
+Suppose $m_n(\mu)=0$ for every $n\ge0$. Then
+\[
+ G(w)=\int_\Gamma \frac{d\mu(z)}{z-w}\quad(w\in\Omega),\qquad
+ G(w)=\sum_{l\ge0}m_{-l-1}(\mu) w^l\quad\text{near }0
+\]
+satisfies $g=(G\circ\phi)\phi'\in H^1(\D)$, that is,
+$\sup_{0<r<1}\int_\T|g(r\xi)|\,d\m(\xi)<\infty$.
+If $G=0$ then $\mu=0$. Conversely every holomorphic $G$ on $\Omega$
+satisfying this $H^1$ condition arises in this way.
+\end{lemma}
+\begin{proof}
+The Taylor expansion follows from the geometric series near zero.
+Pull $\mu$ back to a measure $\nu$ on $\T$ by $\phi$. It annihilates
+every continuous function on $\overline{\D}$ holomorphic in $\D$.
+Indeed, composing with $\phi^{-1}$ gives a continuous function on
+$\overline{\Omega}$ holomorphic in $\Omega$, uniformly approximable
+there by polynomials by Mergelyan's theorem since the complement is connected.
+
+For fixed $\zeta\in\D$ the difference
+\[
+              \frac1{\phi(\xi)-\phi(\zeta)}
+           -  \frac1{\phi'(\zeta)(\xi-\zeta)}
+\]
+has a removable singularity at $\xi=\zeta$ and lies in that disk algebra.
+Consequently $g(\zeta)=\int_\T(\xi-\zeta)^{-1}\,d\nu(\xi)$. The Poisson
+integral of $\nu$ is
+\begin{equation}\label{poisson}
+ \int_\T\frac{1-|\zeta|^2}{|\xi-\zeta|^2}\,d\nu(\xi)
+ = \int_\T\left(1+\frac{\zeta}{\xi-\zeta}
+         +\frac{\bar\zeta\xi}{1-\bar\zeta\xi}\right)d\nu(\xi)
+ =\zeta g(\zeta).
+\end{equation}
+Its radial $L^1$ means are bounded by $\|\nu\|$. This bounds the means
+of $g$ for $r\ge1/2$, while compactness suffices for smaller radii.
+If $G=0$, the Poisson integral vanishes, so all Fourier coefficients
+of $\nu$ vanish and $\mu=0$.
+\newpage
+\noindent
+Conversely, suppose $g=(G\circ\phi)\phi'\in H^1$. Push forward the measures
+$r\xi g(r\xi)\,d\m(\xi)$ by the boundary homeomorphism $\xi\mapsto\phi(\xi)$.
+Their norms are uniformly bounded. Take a weak-star limit $\mu$ along
+a subsequence $r\uparrow1$, possible by separability of $C(\Gamma)$.
+For each fixed integer $n$ we may replace $\phi(\xi)^n$ by $\phi(r\xi)^n$
+in the integrals at a cost tending to zero, by uniform convergence and
+$0\notin\Gamma$. Hence
+\[
+ \begin{aligned}
+ m_n(\mu)
+   &=\lim_{r\uparrow1}\frac1{2\pi i}
+       \int_{|\zeta|=r}\phi(\zeta)^n G(\phi(\zeta))\phi'(\zeta)\,d\zeta\\
+   &=\operatorname{Res}_{w=0} w^n G(w)
+    =\begin{cases}
+        0 & n\ge0,\\
+        [w^{-n-1}]G(w) & n<0 .
+      \end{cases}
+ \end{aligned}
+\]
+The limit is along the selected subsequence. Each contour encloses zero
+once in the positive direction after applying $\phi$. The coefficient
+identity proves the required representation first near zero and then
+throughout $\Omega$ by analytic continuation.
+\end{proof}
+
+\subsection*{Prescribed one-sided omissions}
+In particular, the full Laurent system is dense, since a measure annihilating
+it has $G=0$. The lemma also tests sets of exponents which need not be finite.
+
+\begin{proposition}\label{prescribed}
+Let $F\subseteq\Z$ be bounded above and take an integer $b$ strictly
+above every member of $F$. Then $F$ is nonremovable if and only if
+there is a nonzero holomorphic $G$ on $\Omega$ such that
+\[
+       (G\circ\phi)\phi'\in H^1,\qquad
+       \operatorname{supp}_0 G\subseteq\{b-n-1:n\in F\}.
+\]
+Here $\operatorname{supp}_0$ lists the degrees of nonzero Taylor coefficients
+at zero.
+\end{proposition}
+\begin{proof}
+Multiplication of a measure by $z^b$ shifts its moment at $n$ to the
+index $n-b$. This is invertible on $\Gamma$. Apply Lemma~\ref{analytic}
+to the shifted measure in one direction, and multiply the measure it
+produces by $z^{-b}$ in the other.
+\end{proof}
+
+For a set bounded below, inversion $z\mapsto1/z$ changes the curve to
+another Jordan curve around zero and changes $F$ to $-F$. Composition
+with this homeomorphism preserves uniform approximation. The choice
+of $b$ in the proposition has no effect on the conclusion.

@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,xcolor}
+\usepackage[left=23mm,right=23mm,top=23mm,bottom=23mm]{geometry}
+\definecolor{ink}{HTML}{182C42}
+\definecolor{accent}{HTML}{1D537D}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Omitting infinitely many Laurent powers on a Jordan curve},pdfauthor={Letian Cheng}}
+\pagestyle{empty}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{12pt}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{10pt}{6pt}{\sffamily\bfseries\color{accent}\Large}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{7pt}{3pt}{\sffamily\bfseries\color{accent}\large}}
+\makeatother
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathbb T}
+\newcommand{\D}{\mathbb D}
+\newcommand{\HH}{\mathcal H^1}
+\newcommand{\var}{\operatorname{Var}}
+\newcommand{\m}{\mathfrak m}
+\begin{document}
+\color{ink}
+\fontsize{12}{15.6}\selectfont
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}
+{\sffamily\bfseries\fontsize{23}{27}\selectfont
+Omitting infinitely many Laurent powers\\on a Jordan curve\par}
+{\sffamily Letian Cheng\qquad\textcolor{accent}{18 December 2026}\par}
+\smallskip
+
+Let $\Gamma$ be a Jordan curve in the complex plane with $0$ in its bounded
+complementary component $\Omega$. Call $F\subseteq\Z$ \emph{removable}
+if the complex linear span of $\{z^n:n\in\Z\setminus F\}$ is uniformly
+dense in $C(\Gamma)$. In Problem 7.18 of Hayman and Lingham \cite{HL},
+J. Korevaar asks which curves admit an infinite removable set.
+
+\begin{theorem}\label{main}
+The following conditions are equivalent.
+\begin{enumerate}
+\item Some infinite subset of $\Z$ is removable.
+\item Every finite subset of $\Z$ is removable.
+\item For every nonzero complex polynomial $P$,
+\[
+                       \int_\Gamma |P(z)|\,d\HH(z)=\infty .
+\]
+\item For every nonconstant complex polynomial $Q$ and any simple
+parametrization $\gamma$ going once around $\Gamma$, $Q\circ\gamma$
+has infinite total variation.
+\end{enumerate}
+When these hold, the removable sets form a dense $G_\delta$ in
+$\{0,1\}^{\Z}$. One may omit arbitrarily long consecutive blocks in both
+tails simultaneously.
+\end{theorem}
+
+Here $\HH$ is one-dimensional Hausdorff measure, normalized to give
+segments their usual length. The criterion applies even to curves of
+positive planar measure. It has a local form. Infinitely many points of
+infinite local length suffice. If there are only finitely many, at least
+one of them must still have infinite local length after weighting by
+every integer power of the distance to that point.
+
+\subsection*{Approach and scope}
+Korevaar and Pfluger \cite{KP} studied finite omissions. We give a
+self-contained reduction of the infinite question to a finite obstruction
+and derive that obstruction using the Riemann map. A polynomial recording
+any one finite obstruction gives a nonzero obstruction supported in
+\emph{every} sufficiently large set of exponents. Conversely, when all
+finite omissions are possible, countably many approximation requirements
+can be met at once. We also compute the exact maximum in the finite case
+and give a test for prescribed one-sided sets.
+\newpage\input{moments}
+\newpage\input{criterion}
+\newpage\input{infinite}
+\newpage\input{local}
+\newpage\input{examples}
+\end{document}

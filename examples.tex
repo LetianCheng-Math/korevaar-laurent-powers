@@ -1,0 +1,56 @@
+\section{A family exhibiting every possible maximum}
+Consider a radial graph $\gamma(t)=r(t)e^{it}$, $-\pi\le t\le\pi$.
+Let $\chi$ be a smooth cutoff equal to one near zero and supported
+in $(-1/2,1/2)$, with $0\le\chi\le1$. Put $r(t)=1$ for $t\le0$ and
+\[
+               r(t)=1+\tfrac14\chi(t)t\sin(\omega(t))
+               \qquad (t>0).
+\]
+The positive radius gives a Jordan curve around zero. Its only possible
+point of infinite local length is $1$. For small $t>0$, $|\gamma(t)-1|$
+is comparable to $t$ by the imaginary part and the bound on $r(t)-1$.
+As $|\gamma'|=(r^2+(r')^2)^{1/2}$, local integrability with weight
+$|z-1|^k$ is equivalent to finiteness of
+\[
+       \int_0^\delta t^{k+1}|\omega'(t)|\,|\cos(\omega(t))|\,dt .
+\]
+Indeed the other terms in the radius and its derivative are bounded
+near zero. The length calculation is on compact arcs away from zero
+followed by a limit.
+
+\subsection*{A finite maximum of any prescribed size}
+Take $\omega(t)=t^{-d}$ with an integer $d\ge1$. The substitution
+$u=\omega(t)$ gives
+\[
+                 \int_{\delta^{-d}}^\infty u^{-(k+1)/d}|\cos u|\,du .
+\]
+This converges exactly for $k\ge d$, as is seen by integrating over
+successive periods. Thus $D(z)=(z-1)^d$ and the maximum is $d$.
+In fact any $d$ distinct powers can be removed here. The matrix above
+evaluates the monic falling factorials of degrees $0,\ldots,d-1$ at
+the distinct integers $b-1-n$, so has nonzero Vandermonde determinant.
+
+\subsection*{Infinite omissions with just one singular point}
+For $\omega(t)=e^{1/t}$ the corresponding integral is
+$\int_{e^{1/\delta}}^\infty|\cos u|(\log u)^{-k-1}\,du$.
+It diverges for every $k\ge0$, again by comparison on successive periods.
+Thus $d_1=\infty$ and Theorem~\ref{main} applies.
+
+\begingroup
+\fontsize{10.75}{13}\selectfont
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{HL} W. K. Hayman and E. F. Lingham.
+\href{https://arxiv.org/pdf/1809.07200\#page=166}{Research Problems in Function Theory},
+arXiv:1809.07200, Problem 7.18 and its update, attributed to J. Korevaar.
+\bibitem{KP} J. Korevaar and P. Pfluger.
+\href{https://doi.org/10.1016/1385-7258(74)90020-1}{Spanning sets of powers on wild Jordan curves}.
+Indag. Math. (Proc.) 77 (1974), 293--305.
+\bibitem{KA} J. Korevaar and H. Alexander.
+\href{https://doi.org/10.1112/jlms/s2-13.2.317}{Approximation on wild Jordan curves}.
+J. London Math. Soc. (2) 13 (1976), 317--322.
+\bibitem{KD} J. Korevaar and M. Dixon.
+\href{https://doi.org/10.1007/978-3-0348-7180-8_42}{Lacunary polynomial approximation}.
+In \emph{Linear Spaces and Approximation}, Birkh\"auser (1978).
+\end{thebibliography}
+\endgroup

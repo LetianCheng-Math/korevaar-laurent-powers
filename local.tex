@@ -1,0 +1,50 @@
+\section{Local lengths and the exact finite maximum}
+Let $\Sigma$ be the points $a\in\Gamma$ for which every neighborhood
+meets $\Gamma$ in a set of infinite $\HH$ measure. For $a\in\Sigma$ put
+\[
+ d_a=\min\left\{k\in\{0,1,2,\ldots\}:
+ \int_{\Gamma\cap B(a,\delta)} |z-a|^k\,d\HH(z)<\infty
+ \ \text{for some }\delta>0\right\},
+\]
+with the empty minimum equal to infinity.
+
+\begin{theorem}\label{local}
+An infinite removable set exists precisely when $\Sigma$ is infinite or
+some $d_a$ is infinite. In all other cases put
+\[
+                D(z)=\prod_{a\in\Sigma}(z-a)^{d_a},\qquad
+                d=\sum_{a\in\Sigma}d_a.
+\]
+Then $d$ is the maximum cardinality of a removable set. Every block
+of $d$ consecutive integers is removable. For a finite $F$ and $b>\max F$,
+removability is equivalent to linear independence of
+$\{z^{b-1-n}\bmod D:n\in F\}$ in $\C[z]/(D)$.
+\end{theorem}
+\begin{proof}
+A polynomial with finite weighted integral must vanish on $\Sigma$.
+Near any zero of multiplicity $k$ its modulus is bounded above and
+below by positive multiples of $|z-a|^k$. Thus a nonzero polynomial
+of finite weighted integral forces $\Sigma$ finite and each $d_a$
+finite. Conversely in this latter case $D$ has finite weighted integral.
+The defining neighborhoods handle $\Sigma$, and the compact part left
+over is covered by finitely many neighborhoods of finite length.
+The entire ideal of polynomials with finite weighted integral is
+therefore $(D)$. Use Theorem~\ref{main} and Proposition~\ref{finite}.
+
+The quotient has dimension $d$. For $d$ consecutive exponents choose
+$b$ one greater than the largest. The residues are the ordinary basis
+$1,z,\ldots,z^{d-1}$ in reverse order. If $\Sigma$ is empty then $D=1$,
+$d=0$ and only the empty deletion set works.
+\end{proof}
+
+\subsection*{The test as a matrix}
+When $D$ is nonconstant, test a prescribed finite deletion set by taking
+one column for each $n\in F$ and rows indexed by $(a,j)$ with
+$a\in\Sigma$ and $0\le j<d_a$. Its entries are
+\[
+        M_{(a,j),n}
+        =\left.\frac{d^j}{dz^j} z^{b-1-n}\right|_{z=a}.
+\]
+Vanishing of these jets is equivalent to divisibility by $D$, so
+the test is full column rank. Even a small set of widely separated
+exponents can fail the test when the singular points have symmetries.
